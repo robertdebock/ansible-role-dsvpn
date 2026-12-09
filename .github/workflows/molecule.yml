@@ -36,6 +36,8 @@ jobs:
         distro:
           - image: "enterpriselinux"
             tag: "latest"
+          - image: "enterpriselinux"
+            tag: "9"
           - image: "debian"
             tag: "latest"
           - image: "debian"
